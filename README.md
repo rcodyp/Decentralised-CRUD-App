@@ -86,3 +86,4 @@ Build the web app
 ```shell
 pnpm build
 ```
+# Decentralised-CRUD-App
